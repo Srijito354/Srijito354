@@ -20,7 +20,7 @@
 </p>
 
 ### About Me:
-- I am a 3rd Computer Science and Engineering undergraduate student at the University Insitute of Technology, The University of Burdwan.
+- I am a 4th (final) year Computer Science and Engineering undergraduate student at the University Insitute of Technology, The University of Burdwan.
 - My current work involves reading and understanding seminal research work in the field of Generative AI and Robotics, while trying to implement them from scratch and making them adapt to my hardware and institutional infrastructure constraints. Such constraints make searching for efficiency not just an option but rather a requirement.
 
 ## What I am currently working on:
